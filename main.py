@@ -136,7 +136,7 @@ while True:
         cv2.putText(frame, f"Closed frames: {closed_frames_counter}", (10, 90),
                     cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 0, 255), 2)
 
-    cv2.imshow('DriverEyeGuard MVP', frame)
+    cv2.imshow('Eye-tracker', frame)
 
     if cv2.waitKey(1) & 0xFF == ord('q'):
         break
