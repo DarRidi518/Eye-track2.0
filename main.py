@@ -69,7 +69,7 @@ closed_frames_counter = 0
 warning_active = False
 frame_timestamp = 0  # таймстамп в миллисекундах для VIDEO-режима
 
-print("[INFO] Запуск DriverEyeGuard MVP. Нажмите 'q' для выхода.")
+print("[INFO] Запуск Eye-tracker. Нажмите 'q' для выхода.")
 
 while True:
     ret, frame = cap.read()
